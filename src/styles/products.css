@@ -1,0 +1,252 @@
+.category-navigation {
+  display: grid;
+  gap: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 1rem;
+}
+
+.category-navigation .section-header {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.category-navigation .section-header h2 {
+  color: var(--heading);
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.category-navigation .section-header p {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.category-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.category-list a {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--background);
+  padding: 0.45rem 0.75rem;
+  text-decoration: none;
+}
+
+.product-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  min-width: 0;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 1rem;
+  min-width: 0;
+}
+
+.product-card h2 {
+  color: var(--heading);
+  font-size: 1.15rem;
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+}
+
+.product-description {
+  color: var(--text-muted);
+}
+
+.product-detail-card {
+  display: grid;
+  gap: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 1.5rem;
+  min-width: 0;
+}
+
+.product-detail-content {
+  display: grid;
+  gap: 1rem;
+}
+
+.product-detail-content h2 {
+  color: var(--heading);
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.product-detail-description {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.product-detail-facts {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.product-detail-facts div {
+  display: grid;
+  gap: 0.25rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+}
+
+.product-detail-facts dt,
+.quantity-control label {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.product-detail-facts dd {
+  margin: 0;
+}
+
+.product-detail-action {
+  display: flex;
+  align-items: end;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.product-detail-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.quantity-control {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.quantity-control input {
+  width: 7rem;
+}
+
+.product-facts {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+}
+
+.product-facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.5rem;
+}
+
+.product-facts dt {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.product-facts dd {
+  margin: 0;
+  text-align: right;
+}
+
+.product-results,
+.state-stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.pagination-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 1rem;
+}
+
+.pagination-summary {
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.pagination-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 520px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-navigation,
+  .product-card,
+  .pagination-controls {
+    padding: 0.875rem;
+  }
+
+  .product-detail-card {
+    padding: 1rem;
+  }
+
+  .category-list a,
+  .pagination-actions,
+  .product-detail-links,
+  .product-detail-action {
+    width: 100%;
+  }
+
+  .category-list li,
+  .category-list a,
+  .pagination-actions button,
+  .product-detail-links .button-link,
+  .product-detail-action button {
+    flex: 1 1 100%;
+  }
+
+  .product-detail-action {
+    align-items: stretch;
+  }
+
+  .quantity-control input {
+    width: 100%;
+  }
+
+  .product-facts div,
+  .product-detail-facts div,
+  .pagination-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: stretch;
+    gap: 0.35rem;
+  }
+
+  .pagination-controls {
+    align-items: stretch;
+  }
+
+  .product-facts dd {
+    text-align: left;
+  }
+}

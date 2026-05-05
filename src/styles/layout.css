@@ -1,0 +1,167 @@
+.app-shell {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand-link {
+  color: var(--heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+  margin-right: 0.5rem;
+  min-width: 0;
+}
+
+.primary-nav,
+.management-nav,
+.page-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.management-nav {
+  margin-left: auto;
+}
+
+.nav-section-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.nav-link,
+.button-link {
+  min-height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--heading);
+  background: var(--surface);
+  text-decoration: none;
+  padding: 0.5rem 0.75rem;
+}
+
+.nav-link:hover,
+.button-link:hover,
+.nav-link-active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+.page-content {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.placeholder-page {
+  max-width: 760px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.eyebrow {
+  color: var(--accent-strong);
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.page-description {
+  color: var(--text-muted);
+  max-width: 42rem;
+}
+
+.page-actions {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 760px) {
+  .header-inner,
+  .page-content {
+    padding-inline: 1rem;
+  }
+
+  .management-nav {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .nav-link,
+  .button-link {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .header-inner {
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+
+  .brand-link,
+  .primary-nav,
+  .management-nav {
+    width: 100%;
+  }
+
+  .nav-section-label {
+    width: 100%;
+  }
+
+  .page-content {
+    padding-block: 1.25rem;
+  }
+
+  .page-actions {
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .page-actions .button-link,
+  .page-actions button {
+    flex: 1 1 10rem;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .header-inner,
+  .page-content {
+    padding-inline: 0.75rem;
+  }
+
+  .nav-link,
+  .button-link {
+    padding-inline: 0.6rem;
+  }
+}
